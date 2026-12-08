@@ -1,0 +1,11 @@
+{
+  "values": [
+    "#uniqueitems:stealth/leather_legs",
+    "#uniqueitems:stealth/chainmail_legs",
+    "#uniqueitems:stealth/iron_legs",
+    "#uniqueitems:stealth/golden_legs",
+    "#uniqueitems:stealth/diamond_legs",
+    "#uniqueitems:stealth/netherite_legs",
+    "#uniqueitems:stealth/copper_legs"
+  ]
+}

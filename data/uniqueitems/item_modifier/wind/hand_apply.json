@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:sequence",
+  "functions": [
+    {
+      "type": "minecraft:set_enchantments",
+      "enchantments": {
+        "minecraft:density": 1,
+        "minecraft:breach": 1,
+        "minecraft:wind_burst": 1
+      },
+      "add": true
+    },
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": {
+        "unique_items": {
+          "wind_hand": true
+        }
+      }
+    }
+  ]
+}

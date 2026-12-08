@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:sequence",
+  "functions": [
+    {
+      "type": "minecraft:set_enchantments",
+      "enchantments": {
+        "uniqueitems:shooter_quick_charge_2": 1
+      },
+      "add": false
+    }
+  ]
+}

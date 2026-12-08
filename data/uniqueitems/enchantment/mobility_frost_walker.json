@@ -1,0 +1,33 @@
+{
+  "description": {
+    "text": "Ледоход II (",
+    "italic": false,
+    "extra": [
+      {
+        "text": "Сфера мобильности",
+        "color": "yellow",
+        "bold": true
+      },
+      {
+        "text": ")",
+        "bold": false
+      }
+    ]
+  },
+  "supported_items": "#minecraft:enchantable/foot_armor",
+  "weight": 1,
+  "max_level": 1,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 1,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 0,
+  "slots": [
+    "any"
+  ],
+  "effects": {}
+}

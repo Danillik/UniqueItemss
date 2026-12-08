@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:sequence",
+  "functions": [
+    {
+      "type": "minecraft:set_enchantments",
+      "enchantments": {
+        "uniqueitems:shooter_infinity_1": 1,
+        "uniqueitems:shooter_infinity_2": 0
+      },
+      "add": false
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:sequence",
+  "functions": [
+    {
+      "type": "minecraft:set_components",
+      "components": {
+        "minecraft:equippable": {
+          "slot": "head",
+          "asset_id": "minecraft:turtle_scute",
+          "equip_sound": "minecraft:item.armor.equip_turtle"
+        }
+      }
+    },
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": {
+        "unique_items": {
+          "stealth_hid": false
+        }
+      }
+    }
+  ]
+}

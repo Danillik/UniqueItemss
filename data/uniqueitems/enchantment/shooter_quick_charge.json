@@ -1,0 +1,44 @@
+{
+  "description": {
+    "text": "Быстрая перезарядка (",
+    "italic": false,
+    "extra": [
+      {
+        "text": "Сфера стрелка",
+        "color": "red",
+        "bold": true
+      },
+      {
+        "text": ")",
+        "bold": false
+      }
+    ]
+  },
+  "supported_items": [
+    "minecraft:crossbow"
+  ],
+  "weight": 1,
+  "max_level": 8,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 1,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 0,
+  "slots": [
+    "any"
+  ],
+  "effects": {
+    "minecraft:crossbow_charge_time": {
+      "type": "minecraft:add",
+      "value": {
+        "type": "minecraft:linear",
+        "base": -0.25,
+        "per_level_above_first": -0.25
+      }
+    }
+  }
+}

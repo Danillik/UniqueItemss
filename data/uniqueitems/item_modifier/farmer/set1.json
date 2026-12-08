@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:sequence",
+  "functions": [
+    {
+      "type": "minecraft:set_enchantments",
+      "enchantments": {
+        "uniqueitems:farmer_luck_1": 1
+      },
+      "add": false
+    },
+    {
+      "type": "minecraft:set_enchantments",
+      "enchantments": {
+        "uniqueitems:farmer_luck_2": -5,
+        "uniqueitems:farmer_luck": -5
+      },
+      "add": true
+    },
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": {
+        "unique_items": {
+          "farm_on": true,
+          "fm_l1": true,
+          "fm_l2": false,
+          "farm_l1": false,
+          "farm_l2": false
+        }
+      }
+    }
+  ]
+}

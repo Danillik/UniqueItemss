@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:sequence",
+  "functions": [
+    {
+      "type": "minecraft:set_enchantments",
+      "enchantments": {
+        "minecraft:infinity": 0
+      },
+      "add": false
+    },
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": {
+        "unique_items": {
+          "archer_van_inf": true
+        }
+      }
+    }
+  ]
+}

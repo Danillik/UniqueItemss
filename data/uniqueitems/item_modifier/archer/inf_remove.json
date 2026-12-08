@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:sequence",
+  "functions": [
+    {
+      "type": "minecraft:set_enchantments",
+      "enchantments": {
+        "uniqueitems:archer_infinity": 0
+      },
+      "add": false
+    }
+  ]
+}

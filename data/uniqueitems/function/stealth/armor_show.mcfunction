@@ -1,0 +1,32 @@
+# Невидимости нет: возвращаем настоящий вид брони там, где она была спрятана (stealth/armor_hide). Сначала одна проверка по всем слотам брони, чтобы не гонять остальное зря
+execute unless items entity @s armor.* *[custom_data~{unique_items:{stealth_hid:1b}}] run return 0
+execute if items entity @s armor.head #uniqueitems:stealth/leather_head*[custom_data~{unique_items:{stealth_hid:1b}}] run item modify entity @s armor.head uniqueitems:stealth/show_leather_head
+execute if items entity @s armor.chest #uniqueitems:stealth/leather_chest*[custom_data~{unique_items:{stealth_hid:1b}}] run item modify entity @s armor.chest uniqueitems:stealth/show_leather_chest
+execute if items entity @s armor.legs #uniqueitems:stealth/leather_legs*[custom_data~{unique_items:{stealth_hid:1b}}] run item modify entity @s armor.legs uniqueitems:stealth/show_leather_legs
+execute if items entity @s armor.feet #uniqueitems:stealth/leather_feet*[custom_data~{unique_items:{stealth_hid:1b}}] run item modify entity @s armor.feet uniqueitems:stealth/show_leather_feet
+execute if items entity @s armor.head #uniqueitems:stealth/chainmail_head*[custom_data~{unique_items:{stealth_hid:1b}}] run item modify entity @s armor.head uniqueitems:stealth/show_chainmail_head
+execute if items entity @s armor.chest #uniqueitems:stealth/chainmail_chest*[custom_data~{unique_items:{stealth_hid:1b}}] run item modify entity @s armor.chest uniqueitems:stealth/show_chainmail_chest
+execute if items entity @s armor.legs #uniqueitems:stealth/chainmail_legs*[custom_data~{unique_items:{stealth_hid:1b}}] run item modify entity @s armor.legs uniqueitems:stealth/show_chainmail_legs
+execute if items entity @s armor.feet #uniqueitems:stealth/chainmail_feet*[custom_data~{unique_items:{stealth_hid:1b}}] run item modify entity @s armor.feet uniqueitems:stealth/show_chainmail_feet
+execute if items entity @s armor.head #uniqueitems:stealth/iron_head*[custom_data~{unique_items:{stealth_hid:1b}}] run item modify entity @s armor.head uniqueitems:stealth/show_iron_head
+execute if items entity @s armor.chest #uniqueitems:stealth/iron_chest*[custom_data~{unique_items:{stealth_hid:1b}}] run item modify entity @s armor.chest uniqueitems:stealth/show_iron_chest
+execute if items entity @s armor.legs #uniqueitems:stealth/iron_legs*[custom_data~{unique_items:{stealth_hid:1b}}] run item modify entity @s armor.legs uniqueitems:stealth/show_iron_legs
+execute if items entity @s armor.feet #uniqueitems:stealth/iron_feet*[custom_data~{unique_items:{stealth_hid:1b}}] run item modify entity @s armor.feet uniqueitems:stealth/show_iron_feet
+execute if items entity @s armor.head #uniqueitems:stealth/golden_head*[custom_data~{unique_items:{stealth_hid:1b}}] run item modify entity @s armor.head uniqueitems:stealth/show_golden_head
+execute if items entity @s armor.chest #uniqueitems:stealth/golden_chest*[custom_data~{unique_items:{stealth_hid:1b}}] run item modify entity @s armor.chest uniqueitems:stealth/show_golden_chest
+execute if items entity @s armor.legs #uniqueitems:stealth/golden_legs*[custom_data~{unique_items:{stealth_hid:1b}}] run item modify entity @s armor.legs uniqueitems:stealth/show_golden_legs
+execute if items entity @s armor.feet #uniqueitems:stealth/golden_feet*[custom_data~{unique_items:{stealth_hid:1b}}] run item modify entity @s armor.feet uniqueitems:stealth/show_golden_feet
+execute if items entity @s armor.head #uniqueitems:stealth/diamond_head*[custom_data~{unique_items:{stealth_hid:1b}}] run item modify entity @s armor.head uniqueitems:stealth/show_diamond_head
+execute if items entity @s armor.chest #uniqueitems:stealth/diamond_chest*[custom_data~{unique_items:{stealth_hid:1b}}] run item modify entity @s armor.chest uniqueitems:stealth/show_diamond_chest
+execute if items entity @s armor.legs #uniqueitems:stealth/diamond_legs*[custom_data~{unique_items:{stealth_hid:1b}}] run item modify entity @s armor.legs uniqueitems:stealth/show_diamond_legs
+execute if items entity @s armor.feet #uniqueitems:stealth/diamond_feet*[custom_data~{unique_items:{stealth_hid:1b}}] run item modify entity @s armor.feet uniqueitems:stealth/show_diamond_feet
+execute if items entity @s armor.head #uniqueitems:stealth/netherite_head*[custom_data~{unique_items:{stealth_hid:1b}}] run item modify entity @s armor.head uniqueitems:stealth/show_netherite_head
+execute if items entity @s armor.chest #uniqueitems:stealth/netherite_chest*[custom_data~{unique_items:{stealth_hid:1b}}] run item modify entity @s armor.chest uniqueitems:stealth/show_netherite_chest
+execute if items entity @s armor.legs #uniqueitems:stealth/netherite_legs*[custom_data~{unique_items:{stealth_hid:1b}}] run item modify entity @s armor.legs uniqueitems:stealth/show_netherite_legs
+execute if items entity @s armor.feet #uniqueitems:stealth/netherite_feet*[custom_data~{unique_items:{stealth_hid:1b}}] run item modify entity @s armor.feet uniqueitems:stealth/show_netherite_feet
+execute if items entity @s armor.head #uniqueitems:stealth/copper_head*[custom_data~{unique_items:{stealth_hid:1b}}] run item modify entity @s armor.head uniqueitems:stealth/show_copper_head
+execute if items entity @s armor.chest #uniqueitems:stealth/copper_chest*[custom_data~{unique_items:{stealth_hid:1b}}] run item modify entity @s armor.chest uniqueitems:stealth/show_copper_chest
+execute if items entity @s armor.legs #uniqueitems:stealth/copper_legs*[custom_data~{unique_items:{stealth_hid:1b}}] run item modify entity @s armor.legs uniqueitems:stealth/show_copper_legs
+execute if items entity @s armor.feet #uniqueitems:stealth/copper_feet*[custom_data~{unique_items:{stealth_hid:1b}}] run item modify entity @s armor.feet uniqueitems:stealth/show_copper_feet
+execute if items entity @s armor.head #uniqueitems:stealth/turtle_head*[custom_data~{unique_items:{stealth_hid:1b}}] run item modify entity @s armor.head uniqueitems:stealth/show_turtle_head
+execute if items entity @s armor.chest #uniqueitems:stealth/elytra_chest*[custom_data~{unique_items:{stealth_hid:1b}}] run item modify entity @s armor.chest uniqueitems:stealth/show_elytra_chest

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:sequence",
+  "functions": [
+    {
+      "type": "minecraft:set_enchantments",
+      "enchantments": {
+        "minecraft:quick_charge": 0,
+        "uniqueitems:shooter_quick_charge": {
+          "type": "minecraft:score",
+          "target": {
+            "type": "minecraft:fixed",
+            "name": "#lvl"
+          },
+          "score": "uniqueitems.tmp"
+        }
+      },
+      "add": false
+    }
+  ]
+}

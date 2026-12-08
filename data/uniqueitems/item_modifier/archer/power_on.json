@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:sequence",
+  "functions": [
+    {
+      "type": "minecraft:set_enchantments",
+      "enchantments": {
+        "uniqueitems:archer_power_2": 1
+      },
+      "add": false
+    }
+  ]
+}

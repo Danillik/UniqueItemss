@@ -1,0 +1,44 @@
+{
+  "criteria": {
+    "melee": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "equipment": {
+              "mainhand": {
+                "items": "#minecraft:swords"
+              }
+            }
+          }
+        },
+        "damage": {
+          "direct_entity": {
+            "type": "minecraft:player"
+          }
+        }
+      }
+    },
+    "arrow": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "damage": {
+          "direct_entity": {
+            "type": "#minecraft:arrows"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "melee",
+      "arrow"
+    ]
+  ],
+  "rewards": {
+    "function": "uniqueitems:blast/hit"
+  }
+}

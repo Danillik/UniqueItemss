@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:sequence",
+  "functions": [
+    {
+      "type": "minecraft:set_components",
+      "components": {
+        "minecraft:equippable": {
+          "slot": "chest",
+          "asset_id": "minecraft:elytra",
+          "equip_sound": "minecraft:item.armor.equip_elytra",
+          "damage_on_hurt": false
+        }
+      }
+    },
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": {
+        "unique_items": {
+          "stealth_hid": false
+        }
+      }
+    }
+  ]
+}

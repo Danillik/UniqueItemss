@@ -1,0 +1,11 @@
+{
+  "values": [
+    "#uniqueitems:stealth/leather_chest",
+    "#uniqueitems:stealth/chainmail_chest",
+    "#uniqueitems:stealth/iron_chest",
+    "#uniqueitems:stealth/golden_chest",
+    "#uniqueitems:stealth/diamond_chest",
+    "#uniqueitems:stealth/netherite_chest",
+    "#uniqueitems:stealth/copper_chest"
+  ]
+}

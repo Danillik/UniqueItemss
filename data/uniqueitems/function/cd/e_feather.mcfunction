@@ -1,0 +1,2 @@
+execute if score @s uniqueitems.feather_t matches 1.. run function uniqueitems:cd/timer {id:"feather",name:"Безопасное падение",color:"white",obj:"feather_t",div:20,tc:"green"}
+execute unless score @s uniqueitems.feather_t matches 1.. if score @s uniqueitems.feather_cd matches 1.. run function uniqueitems:cd/timer {id:"feather",name:"Безопасное падение",color:"white",obj:"feather_cd",div:2,tc:"red"}

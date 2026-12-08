@@ -1,0 +1,12 @@
+{
+  "values": [
+    "#uniqueitems:stealth/leather_head",
+    "#uniqueitems:stealth/chainmail_head",
+    "#uniqueitems:stealth/iron_head",
+    "#uniqueitems:stealth/golden_head",
+    "#uniqueitems:stealth/diamond_head",
+    "#uniqueitems:stealth/netherite_head",
+    "#uniqueitems:stealth/copper_head",
+    "#uniqueitems:stealth/turtle_head"
+  ]
+}

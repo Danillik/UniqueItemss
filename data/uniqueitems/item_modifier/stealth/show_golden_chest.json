@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:sequence",
+  "functions": [
+    {
+      "type": "minecraft:set_components",
+      "components": {
+        "minecraft:equippable": {
+          "slot": "chest",
+          "asset_id": "minecraft:gold",
+          "equip_sound": "minecraft:item.armor.equip_gold"
+        }
+      }
+    },
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": {
+        "unique_items": {
+          "stealth_hid": false
+        }
+      }
+    }
+  ]
+}

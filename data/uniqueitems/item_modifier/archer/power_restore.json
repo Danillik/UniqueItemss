@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:sequence",
+  "functions": [
+    {
+      "type": "minecraft:set_enchantments",
+      "enchantments": {
+        "uniqueitems:archer_power": 0,
+        "minecraft:power": {
+          "type": "minecraft:score",
+          "target": {
+            "type": "minecraft:fixed",
+            "name": "#lvl"
+          },
+          "score": "uniqueitems.tmp"
+        }
+      },
+      "add": false
+    }
+  ]
+}
